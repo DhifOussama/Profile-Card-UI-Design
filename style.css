@@ -1,0 +1,130 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  /* background-color: #f0f0f0; */
+  /* background-color: #efd2b0; */
+
+  background-image: linear-gradient(to top, #efd2b0, #ffc570);
+}
+.profile-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 370px;
+  width: 100%;
+  background-color: white;
+  border-radius: 24px;
+  padding: 25px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  position: relative;
+}
+.profile-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 36%;
+  width: 100%;
+  background-color: #1a3263;
+  border-radius: 24px 24px 0 0;
+}
+
+.image {
+  position: relative;
+  height: 150px;
+  width: 150px;
+  border-radius: 50%;
+  background-color: #547792;
+  padding: 3px;
+  margin-bottom: 10px;
+}
+.image .profile-img {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 3px solid white;
+}
+.profile-card .text-data {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.text-data .name {
+  font-family: quicksand, sans-serif;
+  font-size: 24px;
+  font-weight: 600;
+  color: #333;
+}
+.text-data .job {
+  font-family: quicksand, sans-serif;
+  font-size: 20px;
+  color: #680202;
+}
+.profile-card .media-btn {
+  display: flex;
+  align-items: center;
+  margin-top: 15px;
+}
+.media-btn .social-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 18px;
+  height: 34px;
+  width: 34px;
+  border-radius: 50%;
+  margin: 0 8px;
+  background-color: rgb(79, 11, 100);
+  text-decoration: none;
+}
+.profile-card .buttons {
+  display: flex;
+  align-items: center;
+  margin-top: 20px;
+}
+.buttons .btn {
+  font-family: quicksand, sans-serif;
+  color: white;
+  font-size: 14px;
+  font-weight: 500;
+  border: none;
+  border-radius: 24px;
+  margin: 0 10px;
+  padding: 8px 24px;
+  background-color: #547792;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+.buttons .btn:hover {
+  background-color: #1a3263;
+}
+.analytics {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+  font-family: quicksand, sans-serif;
+}
+.analytics .data {
+  display: flex;
+  align-items: center;
+  color: #333;
+  padding: 0 20px;
+  border-right: 2px solid #e7e7e7;
+}
+.data i {
+  font-size: 18px;
+
+  margin-right: 6px;
+}
+.analytics .data:last-child {
+  border-right: none;
+}
